@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "buildervillager",
+  "version": "${version}",
+  "name": "Builder Villager",
+  "description": "Житель-строитель: призовите его клавишей B и выберите дом.",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.example.buildervillager.BuilderVillagerMod"],
+    "client": ["com.example.buildervillager.client.BuilderVillagerClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
